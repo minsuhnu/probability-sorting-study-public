@@ -1,0 +1,1 @@
+PASS: 1,855 individual Bernoulli recurrences independently reproduce the grouped-binomial convolution. Mean, variance, discrete central quantiles, and observed random count agree. No population confidence interval is claimed.

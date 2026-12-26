@@ -1,0 +1,169 @@
+{
+  "raw_rows": 13611,
+  "finite_values": 217776,
+  "max_aspect_definition_error": 0.0,
+  "max_solidity_definition_error": 1.1102230246251565e-16,
+  "unique_after_dedup": 13543,
+  "selected_features_duplicates": 0,
+  "selected_rows": 6182,
+  "split_exact": true,
+  "full_bin_subset_checks": 512,
+  "descriptive": [
+    {
+      "feature": "Area",
+      "D_mean": 32047.92425463336,
+      "D_sd": 4702.567654724719,
+      "S_mean": 44698.73875338754,
+      "S_sd": 4526.60519233653,
+      "standardized_difference": 2.7333239003072447
+    },
+    {
+      "feature": "AspectRation",
+      "D_mean": 1.4910484663517498,
+      "D_sd": 0.09729495001985079,
+      "S_mean": 1.5689741568342268,
+      "S_sd": 0.0966304149313764,
+      "standardized_difference": 0.803256799580274
+    },
+    {
+      "feature": "Solidity",
+      "D_mean": 0.9882517366402629,
+      "D_sd": 0.002877580109286986,
+      "S_mean": 0.987941209016647,
+      "S_sd": 0.0027989093867233513,
+      "standardized_difference": -0.10917524691489261
+    }
+  ],
+  "stratified": [
+    {
+      "A": "Drop area",
+      "B": "Full",
+      "delta": 0.23450134770889489,
+      "stratified_se": 0.012346736652685679,
+      "ci_low": 0.21030218854303034,
+      "ci_high": 0.25870050687475943,
+      "p_approx": 1.9493766467866866e-80,
+      "D_delta": 0.15695488721804512,
+      "S_delta": 0.3388116308470291,
+      "p_holm_approx": 9.746883233933433e-80
+    },
+    {
+      "A": "Drop aspect",
+      "B": "Full",
+      "delta": -0.0021563342318059297,
+      "stratified_se": 0.003577333714099557,
+      "ci_low": -0.009167779472121967,
+      "ci_high": 0.004855111008510109,
+      "p_approx": 0.5466570963571217,
+      "D_delta": -0.0009398496240601503,
+      "S_delta": -0.0037926675094816687,
+      "p_holm_approx": 0.6769392232660418
+    },
+    {
+      "A": "Drop solidity",
+      "B": "Full",
+      "delta": 0.005929919137466308,
+      "stratified_se": 0.0061951103032054705,
+      "ci_low": -0.006212273937069428,
+      "ci_high": 0.018072112212002042,
+      "p_approx": 0.3384696116330209,
+      "D_delta": 0.07236842105263158,
+      "S_delta": -0.08343868520859671,
+      "p_holm_approx": 0.6769392232660418
+    },
+    {
+      "A": "Drop area",
+      "B": "Drop aspect",
+      "delta": 0.2366576819407008,
+      "stratified_se": 0.012295260699853811,
+      "ci_low": 0.2125594137884566,
+      "ci_high": 0.260755950092945,
+      "p_approx": 1.4706348590352627e-82,
+      "D_delta": 0.15789473684210525,
+      "S_delta": 0.34260429835651074,
+      "p_holm_approx": 8.823809154211576e-82
+    },
+    {
+      "A": "Drop area",
+      "B": "Drop solidity",
+      "delta": 0.2285714285714286,
+      "stratified_se": 0.013094114623147786,
+      "ci_low": 0.20290743550061968,
+      "ci_high": 0.2542354216422375,
+      "p_approx": 3.096691582853109e-68,
+      "D_delta": 0.08458646616541353,
+      "S_delta": 0.4222503160556258,
+      "p_holm_approx": 1.2386766331412436e-67
+    },
+    {
+      "A": "Drop aspect",
+      "B": "Drop solidity",
+      "delta": -0.008086253369272232,
+      "stratified_se": 0.006156080478856158,
+      "ci_low": -0.020151949393760395,
+      "ci_high": 0.003979442655215928,
+      "p_approx": 0.1890013021862964,
+      "D_delta": -0.07330827067669173,
+      "S_delta": 0.07964601769911504,
+      "p_holm_approx": 0.5670039065588892
+    }
+  ],
+  "split_sensitivity": [
+    {
+      "seed": 7,
+      "n": 1855,
+      "Full": 0.1105121293800539,
+      "Drop area": 0.3320754716981132,
+      "Drop aspect": 0.1105121293800539,
+      "Drop solidity": 0.11913746630727763,
+      "Random drop": 0.1935309973045822,
+      "Prior only": 0.42641509433962266,
+      "area_delta": 0.2215633423180593
+    },
+    {
+      "seed": 31,
+      "n": 1855,
+      "Full": 0.10134770889487871,
+      "Drop area": 0.33315363881401616,
+      "Drop aspect": 0.09703504043126684,
+      "Drop solidity": 0.10026954177897573,
+      "Random drop": 0.18221024258760107,
+      "Prior only": 0.42641509433962266,
+      "area_delta": 0.23180592991913745
+    },
+    {
+      "seed": 123,
+      "n": 1855,
+      "Full": 0.1078167115902965,
+      "Drop area": 0.3611859838274933,
+      "Drop aspect": 0.1078167115902965,
+      "Drop solidity": 0.11428571428571428,
+      "Random drop": 0.1902964959568733,
+      "Prior only": 0.42641509433962266,
+      "area_delta": 0.2533692722371968
+    },
+    {
+      "seed": 2026,
+      "n": 1855,
+      "Full": 0.11805929919137466,
+      "Drop area": 0.3574123989218329,
+      "Drop aspect": 0.10997304582210242,
+      "Drop solidity": 0.12398921832884097,
+      "Random drop": 0.20485175202156333,
+      "Prior only": 0.42641509433962266,
+      "area_delta": 0.23935309973045826
+    },
+    {
+      "seed": 2027,
+      "n": 1855,
+      "Full": 0.11752021563342319,
+      "Drop area": 0.33962264150943394,
+      "Drop aspect": 0.1078167115902965,
+      "Drop solidity": 0.1320754716981132,
+      "Random drop": 0.18544474393530996,
+      "Prior only": 0.42641509433962266,
+      "area_delta": 0.22210242587601076
+    }
+  ],
+  "notes": "All audits are post hoc; primary results, frozen protocol, and data unchanged. Fixed-stratum CLT approximate; no proof of batch independence."
+}

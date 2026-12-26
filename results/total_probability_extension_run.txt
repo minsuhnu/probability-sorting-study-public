@@ -1,0 +1,38 @@
+{
+  "n": 1855,
+  "fixed_drop_errors": [
+    642,
+    203,
+    218
+  ],
+  "fixed_drop_error_rates": [
+    0.3460916442048518,
+    0.10943396226415095,
+    0.11752021563342319
+  ],
+  "row_counts_by_number_of_error_masks": [
+    1047,
+    602,
+    157,
+    49
+  ],
+  "expected_random_errors": 354.33333333333337,
+  "expected_random_error_rate": 0.19101527403414198,
+  "conditional_variance_count": 168.66666666666669,
+  "conditional_sd_rate": 0.007001171514385681,
+  "exact_central_95_count_interval": [
+    329,
+    380
+  ],
+  "exact_central_95_rate_interval": [
+    0.17735849056603772,
+    0.20485175202156333
+  ],
+  "interval_mass": 0.9547790995065096,
+  "observed_random_error_count": 374,
+  "observed_random_error_rate": 0.20161725067385444,
+  "mean_existing_20_random_seeds": 0.19070080862533687,
+  "min_existing_20_random_seeds": 0.1768194070080862,
+  "max_existing_20_random_seeds": 0.2016172506738544,
+  "interpretation": "Conditional distribution of random one-feature deletion on the fixed test set; not a population confidence interval. No model retraining, selection or changes to original protocol."
+}

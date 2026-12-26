@@ -1,0 +1,65 @@
+{
+  "source_row": 7431,
+  "truth": "SIRA",
+  "features": {
+    "Area": 31519.0,
+    "AspectRation": 1.6164076885914362,
+    "Solidity": 0.9829720879463589
+  },
+  "bins": [
+    1,
+    3,
+    0
+  ],
+  "prior": {
+    "DERMASON": 0.5736075803096834,
+    "SIRA": 0.4263924196903166
+  },
+  "cases": {
+    "Full": {
+      "compatible_cells": 1,
+      "matching_counts": {
+        "DERMASON": 42,
+        "SIRA": 4
+      },
+      "posterior_sira": 0.09536570541225725,
+      "predicted": "DERMASON"
+    },
+    "Drop area": {
+      "compatible_cells": 4,
+      "matching_counts": {
+        "DERMASON": 113,
+        "SIRA": 233
+      },
+      "posterior_sira": 0.670460448009886,
+      "predicted": "SIRA"
+    },
+    "Drop aspect": {
+      "compatible_cells": 4,
+      "matching_counts": {
+        "DERMASON": 158,
+        "SIRA": 36
+      },
+      "posterior_sira": 0.1912400486440211,
+      "predicted": "DERMASON"
+    },
+    "Drop solidity": {
+      "compatible_cells": 4,
+      "matching_counts": {
+        "DERMASON": 149,
+        "SIRA": 13
+      },
+      "posterior_sira": 0.09000165740289473,
+      "predicted": "DERMASON"
+    },
+    "Prior only": {
+      "compatible_cells": 64,
+      "matching_counts": {
+        "DERMASON": 2482,
+        "SIRA": 1845
+      },
+      "posterior_sira": 0.4263924196903166,
+      "predicted": "DERMASON"
+    }
+  }
+}

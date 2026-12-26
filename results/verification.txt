@@ -1,0 +1,1 @@
+PASS: source row linkage and class split, training quantiles, independent frequency dictionary reconstruction for all 1,855 beans × 6 conditions, posterior/prediction/error agreement, Wilson endpoints, paired differences and exact p-values. Supplemental fixed-strata precision check is recorded separately.

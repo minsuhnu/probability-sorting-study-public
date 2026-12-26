@@ -1,0 +1,463 @@
+{
+  "audit": {
+    "raw_rows": 13611,
+    "raw_features": 16,
+    "raw_labels": {
+      "DERMASON": 3546,
+      "SIRA": 2636,
+      "SEKER": 2027,
+      "HOROZ": 1928,
+      "CALI": 1630,
+      "BARBUNYA": 1322,
+      "BOMBAY": 522
+    },
+    "null_cells": 0,
+    "exact_duplicates": 68,
+    "conflicting_rows": 0,
+    "selected_raw": 6182,
+    "selected_clean": 6182,
+    "clean_class": {
+      "DERMASON": 3546,
+      "SIRA": 2636
+    },
+    "train_class": {
+      "DERMASON": 2482,
+      "SIRA": 1845
+    },
+    "test_class": {
+      "DERMASON": 1064,
+      "SIRA": 791
+    },
+    "train": 4327,
+    "test": 1855,
+    "source_sha256": "0a64eff5be87f48c3dbbfc0a12a56c5d5b5167ef8e61cd45d69b3e7c7130c06f",
+    "protocol_sha256": "d1a294c4d5b5037350dd8a9e381d9f0497e1f27f4e83e78b8fd005f84eb1ac22",
+    "bins": [
+      [
+        30909.0,
+        37185.0,
+        43557.5
+      ],
+      [
+        1.4538061874769648,
+        1.5178419453046137,
+        1.59105394683704
+      ],
+      [
+        0.9871076487114625,
+        0.988617211605777,
+        0.9898214111541301
+      ]
+    ],
+    "prior": [
+      0.5736075803096834,
+      0.4263924196903166
+    ],
+    "random_drop_counts": {
+      "Area": 630,
+      "Aspect ratio": 641,
+      "Solidity": 584
+    },
+    "train_correlations": {
+      "DERMASON": {
+        "Area": {
+          "Area": 1.0,
+          "AspectRation": 0.130009,
+          "Solidity": 0.209335
+        },
+        "AspectRation": {
+          "Area": 0.130009,
+          "AspectRation": 1.0,
+          "Solidity": -0.078859
+        },
+        "Solidity": {
+          "Area": 0.209335,
+          "AspectRation": -0.078859,
+          "Solidity": 1.0
+        }
+      },
+      "SIRA": {
+        "Area": {
+          "Area": 1.0,
+          "AspectRation": 0.412674,
+          "Solidity": 0.082287
+        },
+        "AspectRation": {
+          "Area": 0.412674,
+          "AspectRation": 1.0,
+          "Solidity": -0.068627
+        },
+        "Solidity": {
+          "Area": 0.082287,
+          "AspectRation": -0.068627,
+          "Solidity": 1.0
+        }
+      }
+    },
+    "software": {
+      "python": "3.12.16",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "sklearn": "1.8.0",
+      "matplotlib": "3.10.8"
+    }
+  },
+  "metrics": [
+    {
+      "condition": "Full",
+      "n": 1855,
+      "errors": 207,
+      "error_rate": 0.11159029649595688,
+      "accuracy": 0.8884097035040431,
+      "wilson_low": 0.09805695935489592,
+      "wilson_high": 0.1267289990375888,
+      "dermason_errors": 111,
+      "sira_errors": 96,
+      "dermason_error": 0.10432330827067669,
+      "sira_error": 0.1213653603034134,
+      "balanced_error": 0.11284433428704504
+    },
+    {
+      "condition": "Drop area",
+      "n": 1855,
+      "errors": 642,
+      "error_rate": 0.3460916442048518,
+      "accuracy": 0.6539083557951482,
+      "wilson_low": 0.324781135563382,
+      "wilson_high": 0.3680382830640357,
+      "dermason_errors": 278,
+      "sira_errors": 364,
+      "dermason_error": 0.26127819548872183,
+      "sira_error": 0.46017699115044247,
+      "balanced_error": 0.36072759331958215
+    },
+    {
+      "condition": "Drop aspect",
+      "n": 1855,
+      "errors": 203,
+      "error_rate": 0.10943396226415095,
+      "accuracy": 0.8905660377358491,
+      "wilson_low": 0.09602641426679762,
+      "wilson_high": 0.12445578816950378,
+      "dermason_errors": 110,
+      "sira_errors": 93,
+      "dermason_error": 0.10338345864661654,
+      "sira_error": 0.11757269279393173,
+      "balanced_error": 0.11047807572027413
+    },
+    {
+      "condition": "Drop solidity",
+      "n": 1855,
+      "errors": 218,
+      "error_rate": 0.11752021563342319,
+      "accuracy": 0.8824797843665768,
+      "wilson_low": 0.10364950590912057,
+      "wilson_high": 0.13297178136286816,
+      "dermason_errors": 188,
+      "sira_errors": 30,
+      "dermason_error": 0.17669172932330826,
+      "sira_error": 0.03792667509481669,
+      "balanced_error": 0.10730920220906248
+    },
+    {
+      "condition": "Random drop",
+      "n": 1855,
+      "errors": 374,
+      "error_rate": 0.20161725067385444,
+      "accuracy": 0.7983827493261455,
+      "wilson_low": 0.18398466090123228,
+      "wilson_high": 0.22048310866190485,
+      "dermason_errors": 192,
+      "sira_errors": 182,
+      "dermason_error": 0.18045112781954886,
+      "sira_error": 0.23008849557522124,
+      "balanced_error": 0.20526981169738506
+    },
+    {
+      "condition": "Prior only",
+      "n": 1855,
+      "errors": 791,
+      "error_rate": 0.42641509433962266,
+      "accuracy": 0.5735849056603773,
+      "wilson_low": 0.4040842814256969,
+      "wilson_high": 0.44905004656954833,
+      "dermason_errors": 0,
+      "sira_errors": 791,
+      "dermason_error": 0.0,
+      "sira_error": 1.0,
+      "balanced_error": 0.5
+    }
+  ],
+  "confusion_matrices": {
+    "Full": [
+      [
+        953,
+        111
+      ],
+      [
+        96,
+        695
+      ]
+    ],
+    "Drop area": [
+      [
+        786,
+        278
+      ],
+      [
+        364,
+        427
+      ]
+    ],
+    "Drop aspect": [
+      [
+        954,
+        110
+      ],
+      [
+        93,
+        698
+      ]
+    ],
+    "Drop solidity": [
+      [
+        876,
+        188
+      ],
+      [
+        30,
+        761
+      ]
+    ],
+    "Random drop": [
+      [
+        872,
+        192
+      ],
+      [
+        182,
+        609
+      ]
+    ],
+    "Prior only": [
+      [
+        1064,
+        0
+      ],
+      [
+        791,
+        0
+      ]
+    ]
+  },
+  "comparisons": [
+    {
+      "A": "Drop area",
+      "B": "Full",
+      "delta": 0.23450134770889489,
+      "clt_low": 0.2099648600839031,
+      "clt_high": 0.2590378353338867,
+      "boot_low": 0.20808625336927225,
+      "boot_high": 0.2582210242587601,
+      "A_wrong_B_right": 538,
+      "A_right_B_wrong": 103,
+      "p_exact": 5.993673698574248e-72,
+      "p_holm": 2.9968368492871238e-71
+    },
+    {
+      "A": "Drop aspect",
+      "B": "Full",
+      "delta": -0.00215633423180593,
+      "clt_low": -0.009166124687457474,
+      "clt_high": 0.004853456223845613,
+      "boot_low": -0.009177897574123989,
+      "boot_high": 0.004851752021563342,
+      "A_wrong_B_right": 20,
+      "A_right_B_wrong": 24,
+      "p_exact": 0.651587827208914,
+      "p_holm": 0.8062078182643397
+    },
+    {
+      "A": "Drop solidity",
+      "B": "Full",
+      "delta": 0.005929919137466307,
+      "clt_low": -0.006705516331278823,
+      "clt_high": 0.018565354606211438,
+      "boot_low": -0.00646900269541779,
+      "boot_high": 0.018342318059299118,
+      "A_wrong_B_right": 77,
+      "A_right_B_wrong": 66,
+      "p_exact": 0.40310390913216987,
+      "p_holm": 0.8062078182643397
+    },
+    {
+      "A": "Drop area",
+      "B": "Drop aspect",
+      "delta": 0.2366576819407008,
+      "clt_low": 0.21220977420443957,
+      "clt_high": 0.261105589676962,
+      "boot_low": 0.21346361185983828,
+      "boot_high": 0.26199460916442047,
+      "A_wrong_B_right": 539,
+      "A_right_B_wrong": 100,
+      "p_exact": 1.1421893866231204e-73,
+      "p_holm": 6.853136319738722e-73
+    },
+    {
+      "A": "Drop area",
+      "B": "Drop solidity",
+      "delta": 0.22857142857142856,
+      "clt_low": 0.20181184696650784,
+      "clt_high": 0.2553310101763493,
+      "boot_low": 0.2037735849056604,
+      "boot_high": 0.2555256064690027,
+      "A_wrong_B_right": 581,
+      "A_right_B_wrong": 157,
+      "p_exact": 5.183542992999044e-58,
+      "p_holm": 2.0734171971996177e-57
+    },
+    {
+      "A": "Drop aspect",
+      "B": "Drop solidity",
+      "delta": -0.008086253369272238,
+      "clt_low": -0.020630481582447343,
+      "clt_high": 0.004457974843902868,
+      "boot_low": -0.020485175202156335,
+      "boot_high": 0.00431266846361186,
+      "A_wrong_B_right": 63,
+      "A_right_B_wrong": 78,
+      "p_exact": 0.23828700628615238,
+      "p_holm": 0.7148610188584571
+    }
+  ],
+  "random_comparison": {
+    "A": "Random drop",
+    "B": "Full",
+    "delta": 0.09002695417789758,
+    "clt_low": 0.07285598326988803,
+    "clt_high": 0.10719792508590713,
+    "boot_low": 0.07277628032345014,
+    "boot_high": 0.10727762803234502,
+    "A_wrong_B_right": 223,
+    "A_right_B_wrong": 56,
+    "p_exact": 9.234169008985202e-25
+  },
+  "bin_sensitivity": [
+    {
+      "k": 3,
+      "rates": {
+        "Full": 0.10512129380053908,
+        "Drop area": 0.3261455525606469,
+        "Drop aspect": 0.10997304582210242,
+        "Drop solidity": 0.10997304582210242,
+        "Random drop": 0.18005390835579516,
+        "Prior only": 0.42641509433962266
+      }
+    },
+    {
+      "k": 4,
+      "rates": {
+        "Full": 0.11159029649595688,
+        "Drop area": 0.3460916442048518,
+        "Drop aspect": 0.10943396226415095,
+        "Drop solidity": 0.11752021563342319,
+        "Random drop": 0.20161725067385444,
+        "Prior only": 0.42641509433962266
+      }
+    },
+    {
+      "k": 5,
+      "rates": {
+        "Full": 0.08679245283018867,
+        "Drop area": 0.3320754716981132,
+        "Drop aspect": 0.08787061994609165,
+        "Drop solidity": 0.08787061994609165,
+        "Random drop": 0.16657681940700808,
+        "Prior only": 0.42641509433962266
+      }
+    }
+  ],
+  "random_sensitivity": [
+    {
+      "seed": 20261226,
+      "error_rate": 0.20161725067385444
+    },
+    {
+      "seed": 20261227,
+      "error_rate": 0.18867924528301888
+    },
+    {
+      "seed": 20261228,
+      "error_rate": 0.18221024258760107
+    },
+    {
+      "seed": 20261229,
+      "error_rate": 0.19838274932614555
+    },
+    {
+      "seed": 20261230,
+      "error_rate": 0.17681940700808627
+    },
+    {
+      "seed": 20261231,
+      "error_rate": 0.19191374663072777
+    },
+    {
+      "seed": 20261232,
+      "error_rate": 0.18706199460916442
+    },
+    {
+      "seed": 20261233,
+      "error_rate": 0.18706199460916442
+    },
+    {
+      "seed": 20261234,
+      "error_rate": 0.19838274932614555
+    },
+    {
+      "seed": 20261235,
+      "error_rate": 0.19299191374663072
+    },
+    {
+      "seed": 20261236,
+      "error_rate": 0.1881401617250674
+    },
+    {
+      "seed": 20261237,
+      "error_rate": 0.18059299191374664
+    },
+    {
+      "seed": 20261238,
+      "error_rate": 0.18867924528301888
+    },
+    {
+      "seed": 20261239,
+      "error_rate": 0.1902964959568733
+    },
+    {
+      "seed": 20261240,
+      "error_rate": 0.19245283018867926
+    },
+    {
+      "seed": 20261241,
+      "error_rate": 0.19622641509433963
+    },
+    {
+      "seed": 20261242,
+      "error_rate": 0.18544474393530996
+    },
+    {
+      "seed": 20261243,
+      "error_rate": 0.20053908355795147
+    },
+    {
+      "seed": 20261244,
+      "error_rate": 0.19191374663072777
+    },
+    {
+      "seed": 20261245,
+      "error_rate": 0.19460916442048518
+    }
+  ]
+}
